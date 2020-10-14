@@ -1,14 +1,14 @@
 ### Assumptions
 
 Transmission mechanisms, in order of importance
-* Aerosol
-** Indoor
-** Long range
-** Lasts until dispersed
-* Droplet
-** Close range
-** Only during close contact
-* Fomites
-** We ignore outdoor
-** Fat tail of aerosol
+ 1. Aerosol
+* Indoor
+* Long range
+* Lasts until dispersed
+ 2. Droplet
+* Close range
+* Only during close contact
+ 3. Fomites
+* We ignore outdoor
+* Lasts until decay
 
