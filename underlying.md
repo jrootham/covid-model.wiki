@@ -1,3 +1,3 @@
-* [[Jim][jimModel]]
-* [[John][johnModel]]
-* [[Consensus][[commonModel]]
+* [[Jim|jimModel]]
+* [[John|johnModel]]
+* [[Consensus|commonModel]]
