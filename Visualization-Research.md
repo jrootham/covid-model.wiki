@@ -12,7 +12,7 @@ Fairly simple visual “modeling” transmission through international travel. U
 [write up & model](http://ig-legacy.ft.com/content/965eb33e-8112-11de-92e7-00144feabdc0)
 
 **GLEaMviz** – _simulator, desktop application_
-“GLEAM is based on a multidisciplinary approach that combines mathematical modeling and computational science with real-world data and sophisticated interface design.” I’m including because it’s so complex, but might have some insight if we look into how people have visualized more clearly the outputs from this (see Epi-Rail).
+“GLEAM is based on a multidisciplinary approach that combines mathematical modeling and computational science with real-world data and sophisticated interface design.” I’m including because it’s so complex, but might have some insight if we look into how people have visualized more clearly the outputs from this (see _Epi-Rail_).
 [website](http://www.gleamviz.org/simulator/client/) • [article with screenshots of interface](https://bmcinfectdis.biomedcentral.com/articles/10.1186/1471-2334-11-37)
 
 ————————
