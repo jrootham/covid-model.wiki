@@ -12,7 +12,7 @@ Demographics and existing knowledge:
 * How would you rate your experience with data visualizations? (1- no experience, 5 very experienced)
 * How familiar are you with the different modes of covid-19 transmission? (1-no knowledge, 5-expert)
  
-## Ask the user to play the game until they win/lose
+**Ask the user to play the game until they win/lose**
 
 Usability:
 * How well did you feel that you understood how to play the game at the beginning? (1-not at all, 5-very well)
